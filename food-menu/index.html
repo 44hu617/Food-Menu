@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurant Menu</title>
+  <style>
+    :root {
+      --brand-1: #499A13;
+      --brand-2: #8ECA3C;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-zinc-900 text-zinc-100">
+  <div class="mx-auto w-full max-w-6xl px-4 py-8">
+    <header class="mb-6">
+      <h1 class="text-center text-3xl font-extrabold tracking-tight">Restaurant Menu</h1>
+      <p class="mt-2 text-center text-sm text-zinc-400">Pick a category or search an item</p>
+    </header>
+
+    <section class="rounded-2xl border border-zinc-800 bg-zinc-950/40 p-4 shadow-sm">
+      <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+        <div class="flex flex-wrap gap-2">
+          <button
+            id="all"
+            class="category-btn rounded-xl bg-[color:var(--brand-2)]/90 px-5 py-2 text-sm font-bold text-zinc-900 transition hover:bg-[color:var(--brand-2)]"
+          >
+            All
+          </button>
+          <button
+            id="lunch"
+            class="category-btn rounded-xl bg-[color:var(--brand-2)]/90 px-5 py-2 text-sm font-bold text-zinc-900 transition hover:bg-[color:var(--brand-2)]"
+          >
+            Lunch
+          </button>
+          <button
+            id="breakfast"
+            class="category-btn rounded-xl bg-[color:var(--brand-2)]/90 px-5 py-2 text-sm font-bold text-zinc-900 transition hover:bg-[color:var(--brand-2)]"
+          >
+            Breakfast
+          </button>
+          <button
+            id="beverages"
+            class="category-btn rounded-xl bg-[color:var(--brand-2)]/90 px-5 py-2 text-sm font-bold text-zinc-900 transition hover:bg-[color:var(--brand-2)]"
+          >
+            Beverages
+          </button>
+        </div>
+
+        <div class="flex w-full flex-col gap-2 sm:w-[420px] md:w-[360px]">
+          <div class="flex gap-2">
+            <input
+              type="text"
+              placeholder="Search items..."
+              class="h-11 flex-1 rounded-xl border border-zinc-700 bg-zinc-950 px-4 text-sm outline-none ring-offset-zinc-900 placeholder:text-zinc-600 focus:ring-2 focus:ring-[color:var(--brand-2)]"
+              id="input"
+            />
+            <button
+              class="h-11 rounded-xl bg-[color:var(--brand-2)] px-6 text-sm font-bold text-zinc-900 transition hover:bg-[color:var(--brand-1)]"
+              id="searchBtn"
+            >
+              Search
+            </button>
+          </div>
+          <p id="searchMessage" class="min-h-[18px] text-xs text-zinc-400"></p>
+        </div>
+      </div>
+    </section>
+
+    <main class="mt-6">
+      <div id="cards" class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="app.js"></script>
+</body>
+</html>
